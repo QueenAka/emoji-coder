@@ -9,6 +9,7 @@ const decodeBtn = document.getElementById("decodeBtn");
 let randomEmojis = ["🏳️‍⚧️", "🇳🇴", "🍂", "💫", "🦔", "🤖"]; // Dis me fr
 let selectedEmoji =
   randomEmojis[Math.floor(Math.random() * randomEmojis.length)];
+preview.textContent = selectedEmoji;
 
 const emojis = emojiData.map((item) => ({
   emoji: item.emoji,
