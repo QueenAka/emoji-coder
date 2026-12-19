@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emoji Encoder</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Emoji Encoder</h1>
+      <p class="subtitle">Hide files inside a single emoji :0</p>
+      <div class="section">
+        <label>Choose an emoji</label>
+        <input type="search" id="emojiSearch" placeholder="Search emojis..." />
+        <div class="picker-controls">
+          <select id="emojiCategory">
+            <option value="">All categories</option>
+          </select>
+        </div>
+        <div class="emoji-preview" id="preview">🍎</div>
+        <div id="emojiGrid" class="emoji-grid">Loading...</div>
+        <label for="file">Select file</label>
+        <input type="file" id="file" />
+        <button class="primary" id="encodeBtn">Encode to Emoji</button>
+      </div>
+      <div class="divider"></div>
+      <div class="section">
+        <label for="encodedFile">Upload encoded .txt file</label>
+        <input type="file" id="encodedFile" accept=".txt,text/plain" />
+        <button class="primary" id="decodeBtn">Decode Emoji</button>
+      </div>
+      <div id="status" class="status hidden"></div>
+      <div id="progress" class="progress hidden">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+      <p class="note">
+        Files are processed in your browser, nothing is uploaded to a server<br />
+        This site was made with absolutely no use of AI<br />
+        Inspired by
+        <a
+          href="https://x.com/linguinelabs/status/2133963001506267398"
+          target="_blank"
+          >this tweet</a
+        >
+        by
+        <a href="https://x.com/linguinelabs" target="_blank">@linguinelabs</a>
+      </p>
+    </div>
+  </body>
+</html>
